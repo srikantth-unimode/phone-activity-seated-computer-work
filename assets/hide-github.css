@@ -1,0 +1,5 @@
+/* Hide theme buttons that link to the GitHub repository */
+.project-name + .project-tagline + .btn,
+header.page-header a.btn {
+  display: none !important;
+}
