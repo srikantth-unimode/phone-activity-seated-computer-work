@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="en-US">
   <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    {% seo %}
+    <title>{{ page.title | default: site.title }}</title>
+    <meta name="description" content="{{ page.description | default: site.description }}">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <style>
       header.page-header a.btn { display: none !important; }
@@ -12,9 +12,9 @@
   </head>
   <body>
     <header class="page-header" role="banner">
-      <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
-      {% if site.description or page.description %}
-        <h2 class="project-tagline">{{ page.description | default: site.description }}</h2>
+      <h1 class="project-name">{{ page.title | default: site.title }}</h1>
+      {% if site.description %}
+        <h2 class="project-tagline">{{ site.description }}</h2>
       {% endif %}
     </header>
     <main id="content" class="main-content" role="main">
